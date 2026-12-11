@@ -1,0 +1,6 @@
+{
+  "name": "Vespera Residences",
+  "description": "Interactive 3D coastal luxury residential development with floor explorer, architectural floor plans, 360-degree room tours, and private viewing reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
